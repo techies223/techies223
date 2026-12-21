@@ -1,16 +1,22 @@
-## Hi there 👋
+# Madhan Balaji
 
-<!--
-**techies223/techies223** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science graduate with experience in HR and operations. I am interested in practical software, AI automation and the way technology can support everyday work.
 
-Here are some ideas to get you started:
+**[Portfolio](https://techies223.github.io/My-portfolio-/)** · [Projects](https://techies223.github.io/My-portfolio-/projects/) · [Journal](https://techies223.github.io/My-portfolio-/blog/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently exploring
+
+- Agentic workflows, tool calling, MCP and REST APIs
+- Local AI models, Docker and personal knowledge systems
+- Python, Django and web development
+
+## Selected work
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| [Personal portfolio](https://github.com/techies223/My-portfolio-) | HTML, CSS, JavaScript and GitHub Pages | Live |
+| [Restaurant management](https://techies223.github.io/My-portfolio-/projects/restaurant.html) | Django web application | Academic project |
+| [Local AI assistant](https://techies223.github.io/My-portfolio-/projects/local-ai.html) | Personal knowledge and local/cloud AI | Exploring |
+| [Dear Reader](https://techies223.github.io/My-portfolio-/projects/dear-reader.html) | Reading community | Concept |
+
+Outside technology, I enjoy literature, philosophy and thoughtful conversations.
